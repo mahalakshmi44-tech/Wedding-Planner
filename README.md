@@ -1,5 +1,8 @@
 # Maya Kapoor | Luxury Weddings & Commercial Event Planning
 
+**Live Demo (Vercel):** https://wedding-planner-git-main-maha03.vercel.app/  
+**GitHub Repository:** https://github.com/mahalakshmi44-tech/Wedding-Planner
+
 A premier, fully responsive portfolio and consultation website designed for a Luxury Wedding Planner and Commercial Event Director. Built with modern semantic **HTML5**, **CSS3** (custom properties, glassmorphism, animations, dark/light modes), **Bootstrap 5.3** (responsive 12-column grid, form controls, utility classes, theme sync), and vanilla **JavaScript** (DOM manipulation, portfolio filtering, accessible case study lightbox, event investment estimator, and accessible form validation).
 
 ---
